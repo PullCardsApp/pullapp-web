@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PullApp | The Ultimate Card Ecosystem</title>
+    <style>
+        :root {
+            --primary: #D4AF37; /* Your App's Gold */
+            --bg: #050505;
+            --surface: #111;
+            --text: #fff;
+            --gray: #888;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* NAVIGATION */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            border-bottom: 1px solid #222;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--primary);
+            text-transform: uppercase;
+        }
+
+        .cta-btn {
+            background-color: var(--primary);
+            color: black;
+            padding: 10px 24px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: transform 0.2s;
+        }
+
+        .cta-btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #000 70%);
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        h1 span {
+            color: var(--primary);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--gray);
+            max-width: 600px;
+            margin-bottom: 40px;
+        }
+
+        .app-badges {
+            display: flex;
+            gap: 20px;
+        }
+
+        .badge {
+            height: 50px;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-decoration: none;
+            background: #111;
+            transition: border-color 0.3s;
+        }
+
+        .badge:hover {
+            border-color: var(--primary);
+        }
+
+        /* FEATURES GRID */
+        .features {
+            padding: 100px 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: var(--surface);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid #222;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+        }
+
+        .icon {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+
+        .feature-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .feature-desc {
+            color: var(--gray);
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 50px;
+            border-top: 1px solid #222;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        /* MOBILE TWEAKS */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .app-badges { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">PullApp</div>
+        <a href="#download" class="cta-btn">Get Early Access</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Scan. Trade. <br><span>Dominate.</span></h1>
+        <p class="subtitle">The all-in-one ecosystem for card collectors. Scan your collection in seconds, find global bounties, and trade safely.</p>
+        
+        <div class="app-badges" id="download">
+            <a href="#" class="badge">
+                <span> Download on iOS</span>
+            </a>
+            <a href="#" class="badge">
+                <span>🤖 Get on Android</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <div class="icon">📸</div>
+            <h3 class="feature-title">AI Scanner</h3>
+            <p class="feature-desc">Instantly identify cards and get real-time market values with a single photo.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">🏆</div>
+            <h3 class="feature-title">Leaderboards</h3>
+            <p class="feature-desc">Compete for the highest collection value and earn exclusive "First Discovery" badges.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">🤝</div>
+            <h3 class="feature-title">Safe Marketplace</h3>
+            <p class="feature-desc">Buy, sell, and trade with confidence using our verified user system.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 PullApp Inc. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
